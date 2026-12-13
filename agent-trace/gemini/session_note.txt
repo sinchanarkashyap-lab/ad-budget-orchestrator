@@ -1,0 +1,1 @@
+No local external coding-agent session JSONL files were exported; development was carried out via Gemini and PowerShell as recorded in log.txt.
